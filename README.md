@@ -2,7 +2,7 @@
 
 Configure a survey popup from **Content** and **Styling** tabs and watch a live mobile preview update on every keystroke (no save button).
 
-**Live demo:** _add your Vercel/Netlify URL here after deploying_
+**Live demo:** https://survey-campaign-builder-nu.vercel.app
 
 ## Setup
 
